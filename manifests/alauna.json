@@ -1,11 +1,25 @@
 {
-  "versionCode": 22,
-  "versionName": "1.1.22",
+  "versionCode": 23,
+  "versionName": "1.1.23",
   "minSdkVersion": 24,
   "targetSdkVersion": 36,
-  "releaseDate": "2026-11-24",
+  "releaseDate": "2026-12-06",
   "apkUrl": "https://play.google.com/store/apps/details?id=com.app.alauna",
   "releases": [
+    {
+      "versionCode": 23,
+      "versionName": "1.1.23",
+      "notes": [
+        "Artist Metadata & Biographies Overhaul: Removed the Last.fm API integration following the discontinuation of free API keys on December 1, 2026. Migrated artist discovery and genre tagging to MusicBrainz with automatic rate-limit retries and multi-tier Wikipedia biography resolution.",
+        "Accurate Artist Portraits: Fixed Deezer artwork mismatches by scoring MusicBrainz relations across multiple IDs and enforcing strict artist-name matching instead of relying on generic fan-count fallbacks.",
+        "Advanced Audio Metadata Tagging: Added support for extended Vorbis, ID3, and MP4 fields (Description, Synopsis, Subtitle, URL/PURL, Label, Copyright, Conductor, Remixer, Mood, BPM, ISRC, Language), custom key-value tags, one-tap full metadata copying, and deduplicated link cards extracted across all tags.",
+        "Shake Gesture Shortcuts: Added configurable device shake gestures under Playback Settings, with four sensitivity presets (Gentle to Hard) and eight instant actions: Shuffle All, Next/Previous Track, Play/Pause, Toggle Like Status, Daily Mixes, Sleep Timer, and Quick Search.",
+        "Playlist Artwork Collage Fix: Expanded cover-art candidate resolution to eight tracks and added self-healing artwork fallback, allowing playlist thumbnails to automatically reflow and fill blank grid spaces when tracks lack embedded cover art.",
+        "Lyric Studio Sync, Offset & Seekbar Fixes: Fixed the seekbar prematurely jumping to the end before playback preparation. Standardized LRC [offset:±ms] timing across live previews and embedded tags to prevent double-shifting, and added safe decoder and file-handle release during writes to prevent Opus/Ogg playback crashes.",
+        "Smarter Online Lyrics Search: Prioritized synced LRC results and the closest duration matches. Added live retry and network status feedback with one-tap retry, and retained search results per song to eliminate redundant API calls.",
+        "Draggable Scrollbar & UI Polish: Fixed the fast-scroller to reach the exact bottom of long lists with viewport-adaptive thumb sizing for landscape and split-screen modes. Unified the App Update dialog with the Material 3 Release Notes layout and refined the All Songs shuffle layout."
+      ]
+    },
     {
       "versionCode": 22,
       "versionName": "1.1.22",
