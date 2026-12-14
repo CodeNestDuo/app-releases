@@ -21,6 +21,8 @@ body:
         - Aurelia (Mobile & Tablet)
         - Aurelia TV (Android TV & Google TV)
         - Alauna (Android Music Player)
+        - AniLit (Anime & Manga)
+        - Openwhyd (Android Music Discovery Client)
         - All apps
     validations:
       required: true
