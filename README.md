@@ -31,6 +31,7 @@ Choose the appropriate submission form:
 | Aurelia (Mobile & Tablet) | [Report a Bug](https://github.com/CodeNestDuo/app-releases/issues/new?template=aurelia-mobile.yml) |
 | Aurelia TV (Android TV & Google TV) | [Report a Bug](https://github.com/CodeNestDuo/app-releases/issues/new?template=aurelia-tv.yml) |
 | Alauna (Android Music Player) | [Report a Bug](https://github.com/CodeNestDuo/app-releases/issues/new?template=alauna.yml) |
+| Openwhyd (Android Music Discovery Client) | [Report a Bug](https://github.com/CodeNestDuo/app-releases/issues/new?template=openwhyd.yml) |
 | All Applications | [Feature Request](https://github.com/CodeNestDuo/app-releases/issues/new?template=feature-request.yml) |
 
 ### Before submitting an issue
@@ -61,6 +62,7 @@ app-releases/
 │       ├── aurelia-mobile.yml
 │       ├── aurelia-tv.yml
 │       ├── alauna.yml
+│       ├── openwhyd.yml
 │       ├── feature-request.yml
 │       └── config.yml
 ├── manifests/
