@@ -1,0 +1,16 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/CodeNestDuo/app-releases/releases",
+  "releases": [
+    {
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "notes": [
+        "Initial Release: Native Android client for Openwhyd with GeckoView and Media3 playback.",
+        "Multi-Language Support: Localized interface across 19 languages with dynamic app shortcuts.",
+        "Explore & Curate: Browse Hot Tracks, Curators, User Profiles, Playlists, and Listening Scrapbook."
+      ]
+    }
+  ]
+}
