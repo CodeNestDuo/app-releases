@@ -1,15 +1,29 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/CodeNestDuo/app-releases/releases",
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/CodeNestDuo/app-releases/releases#release-openwhyd-latest",
   "releases": [
+    {
+      "versionCode": 2,
+      "versionName": "1.1.0",
+      "notes": [
+        "Player Controls & Sleep Timer: Added Shuffle, Repeat (Off / All / One), Track Info dialog, clickable curator links, and a 3-tab Sleep Timer (by Time, Track Count, or Target Track).",
+        "YouTube Ad-to-Track Fix: Fixed playback getting stuck after ads or manual skips, with a natural 1–6s auto-skip window once YouTube unlocks its Skip button.",
+        "Redesigned UI & Track Cards: Refreshed Freshly Added and base track cards with cleaner layouts, plus likes count and a viewer to see who liked each track.",
+        "Playlist Details Revamp: Unified collapsing top bar & hero header with Play All/Shuffle actions and automatic loading of the next 50 tracks as you scroll.",
+        "Soundprint Share Card: Redesigned shareable listening snapshot featuring Top 3 Tracks, Top 3 Curators, a single stacked music sources bar, unclipped footer links, and a ZXing QR code.",
+        "In-App Updates & Release Notes: Added Check for Updates and Release Notes options in Settings to track new releases directly from the app.",
+        "Structured Diagnostics Sharing: Enhanced Diagnostics Logs with proper structured sharing alongside on-screen viewing.",
+        "Full Localization & Stability: Localized all new player, sleep timer, and Soundprint strings across 19 languages, and fixed replay/repeat after sleep timer completion."
+      ]
+    },
     {
       "versionCode": 1,
       "versionName": "1.0.0",
       "notes": [
         "Initial Release: Native Android client for Openwhyd with GeckoView and Media3 playback.",
         "Multi-Language Support: Localized interface across 19 languages with dynamic app shortcuts.",
-        "Explore & Curate: Browse Hot Tracks, Curators, User Profiles, Playlists, and Listening Scrapbook."
+        "Explore & Curate: Browse Hot Tracks, Curators, User Profiles, Playlists, Post Tracks, basic stats, and Listening Scrapbook."
       ]
     }
   ]
