@@ -1,11 +1,22 @@
 {
-  "versionCode": 24,
-  "versionName": "1.1.24",
+  "versionCode": 25,
+  "versionName": "1.1.3",
   "minSdkVersion": 24,
   "targetSdkVersion": 36,
-  "releaseDate": "2026-12-07",
+  "releaseDate": "2026-12-18",
   "apkUrl": "https://play.google.com/store/apps/details?id=com.app.alauna",
   "releases": [
+    {
+      "versionCode": 25,
+      "versionName": "1.1.3",
+      "notes": [
+        "Year-End Sound Print Snapshot: Celebrate the new year with a personalized snapshot of your listening habits, complete with easy screenshot sharing.",
+        "Statistics Screen Refinements: Polished the library statistics dashboard for clearer insights, cleaner layout spacing, and smoother browsing.",
+        "Multi-Protocol Casting: Added built-in casting support for Google Cast, DLNA, and Web/LAN Cast so you can stream your local music directly to smart TVs, speakers, and browsers on your network.",
+        "Diagnostics Sharing & Reporting: Upgraded in-app diagnostics with streamlined sharing options, including direct GitHub issue reporting and pre-formatted email export for faster troubleshooting.",
+        "Home & MiniPlayer Refinements: Polished the home screen layout and refined MiniPlayer controls and options for smoother navigation and quicker playback access."
+      ]
+    },
     {
       "versionCode": 24,
       "versionName": "1.1.24",
