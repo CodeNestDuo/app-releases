@@ -1,11 +1,22 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
+  "versionCode": 2,
+  "versionName": "1.0.1",
   "minSdkVersion": 24,
   "targetSdkVersion": 36,
-  "releaseDate": "2026-12-25",
+  "releaseDate": "2026-12-26",
   "apkUrl": "https://play.google.com/apps/testing/com.app.shisho",
   "releases": [
+    {
+      "versionCode": 2,
+      "versionName": "1.0.1",
+      "notes": [
+        "Built-in RSS Reader: Subscribe to feeds, browse unread, all, and saved articles, and get started quickly with a curated collection of topic and regional feeds.",
+        "RSS Digest Creation: Bundle unread or selected articles into exportable EPUB digests so you can read them offline like a magazine or book.",
+        "Better Feed Filtering & Inspection: Tap any feed to inspect its details, refresh it individually, and see clear error messages if a fetch fails. Category chips are now replaced by a compact filter button with a count badge and a searchable multi-select menu.",
+        "Clearer Read Indicators: Read articles now display a subtle Read badge and softer title styling so it is easy to tell what you have already finished.",
+        "Reader & Comic Refinements: Improved text alignment and justified content preferences, refined EPUB styling behavior, and polished reader and comic navigation controls."
+      ]
+    },
     {
       "versionCode": 1,
       "versionName": "1.0.0",
