@@ -1,0 +1,24 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "minSdkVersion": 24,
+  "targetSdkVersion": 36,
+  "releaseDate": "2026-12-25",
+  "apkUrl": "https://play.google.com/apps/testing/com.app.shisho",
+  "releases": [
+    {
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "notes": [
+        "Initial Release: Native Android ebook, document, and comic reader built with Jetpack Compose, Material 3, Navigation 3, and ObjectBox.",
+        "Multi-Format Reading Engine: Dedicated readers for EPUB (custom Kotlin ZIP/OPF/TOC extractor and WebView JS bridge), PDF (PDF.js), TXT, Markdown, and HTML with live fonts, spacing, margins, alignment, themes, and Publisher Default typography.",
+        "Comic, Manga & Webtoon Support: Read CBZ, ZIP, and CBR (RAR4) archives with disk-cached page extraction, bounded sampled bitmap decoding, pinch and double-tap zoom, ComicInfo.xml metadata parsing and editing, and Publisher/LTR/RTL/Vertical reading modes.",
+        "Cross-Format Read Aloud (TTS): Unified Text-to-Speech queue with chapter and page transitions, live cross-node sentence highlighting, tap-to-seek, mid-chapter resume, mini-player controls, and customizable playback.",
+        "Precision Progress & Annotations: Dual-anchor EPUB positioning (scroll percentage plus epubcfi) with transient highlight restoration, full-text in-book search with match navigation, bookmarks, highlights, and notes.",
+        "Smart Library & Collections: Differential startup scanning, unified folder browser, My Library and My Stash shelves with format and status filters, custom collections with icons, Trash/restore management, and metadata enrichment via Gutenberg, Open Library, and ISBN.",
+        "Offline Catalog & OPDS Discovery: Bundled offline Project Gutenberg catalog indexed in ObjectBox alongside reorderable, customizable OPDS 1.2/2.0 sources (including Open Library and OpenEdition) and filter-aware search.",
+        "Appearance, Preferences & Diagnostics: Dynamic Material 3 theming with custom seed colors, palette styles, AMOLED mode, app fonts, global Reader Preferences (including Reading Mode), granular per-screen preference resets, and an in-app Log Manager."
+      ]
+    }
+  ]
+}
