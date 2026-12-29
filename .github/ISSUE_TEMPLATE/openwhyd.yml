@@ -1,0 +1,100 @@
+
+name: Openwhyd Android Bug Report
+description: Report a bug in the Openwhyd Android app.
+title: "[Openwhyd]: "
+labels:
+  - bug
+  - app:openwhyd
+  - needs-triage
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping us improve Openwhyd for Android!
+        Please provide as much detail as possible.
+        Do not include passwords, access tokens or private account credentials.
+
+  - type: input
+    id: app_version
+    attributes:
+      label: Openwhyd Android app version
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Android device
+      description: Include the manufacturer and model.
+      placeholder: e.g. Samsung Galaxy S24, Pixel 8, OnePlus 12
+    validations:
+      required: true
+
+  - type: input
+    id: android_version
+    attributes:
+      label: Android version
+      placeholder: e.g. Android 15
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue type
+      description: What part of the app is affected?
+      options:
+        - Music playback
+        - YouTube playback
+        - SoundCloud playback
+        - Vimeo playback
+        - Other music source
+        - Authentication / Account
+        - Stream / Feed
+        - Search / Discovery
+        - Playlists
+        - Curators / Profiles
+        - Queue / Player controls
+        - UI / Navigation
+        - Other
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      placeholder: Describe what happened.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open...
+        2. Navigate to...
+        3. Select...
+        4. Observe the issue.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      placeholder: What did you expect to happen?
+    validations:
+      required: false
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Logs, screenshots or videos
+      description: Attach relevant logs or media. Remove private information first.
+    validations:
+      required: false

@@ -1,0 +1,100 @@
+{
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "minSdkVersion": 24,
+  "targetSdkVersion": 36,
+  "releaseDate": "2026-12-29",
+  "apkUrl": "https://play.google.com/apps/testing/com.app.shisho",
+  "releases": [
+    {
+      "versionCode": 6,
+      "versionName": "1.0.5",
+      "notes": [
+        "MOBI & Kindle Book Support: Added support for MOBI, AZW3, AZW, and PRC ebooks, expanding the range of Kindle books that can be read in Shisho.",
+        "Improved Library Compatibility: Integrated the newly supported ebook formats throughout the library, including automatic book information and cover retrieval.",
+        "PDF Reliability & Stability: Improved PDF document loading and recovery to provide a more resilient reading experience.",
+        "Reader Experience Refinements: Applied consistency improvements and general cleanup across supported reading formats."
+      ]
+    },
+    {
+      "versionCode": 5,
+      "versionName": "1.0.4",
+      "notes": [
+        "Offline English Dictionary: Introduced an extensive offline English dictionary with more than one million entries, making word definitions available without an internet connection.",
+        "Faster Onboarding: Simplified the initial setup experience and improved background catalog update scheduling.",
+        "Reader Highlight Preferences: Added customizable default highlight colors, with a selection of eight colors to choose from.",
+        "Open Documents in Shisho: Added support for opening EPUB, PDF, TXT, Markdown, HTML, CBZ, and CBR files directly from other apps.",
+        "Improved Read Aloud Controls: Refined the reading mini-player and improved navigation between chapters and sections.",
+        "PDF Reading Improvements: Enhanced vertical reading, zoom gestures, text highlighting, and navigation through search results.",
+        "Improved Reader Search: Made document search more responsive and refined its behavior while navigating through a book.",
+        "Bookmarks & Reading Notes: Improved bookmark context and the presentation of saved reading references.",
+        "EPUB Notes & Footnotes: Added better support for footnotes and endnotes, including convenient navigation between references and their corresponding notes.",
+        "Standalone Dictionary: Added a dedicated dictionary section with word forms, synonyms, antonyms, and pronunciation support.",
+        "OPDS Catalog Expansion: Added Unglue.it and Fireside Folio to the built-in book discovery sources.",
+        "General Cleanup: Removed unused resources and updated application documentation and legal information."
+      ]
+    },
+    {
+      "versionCode": 4,
+      "versionName": "1.0.3",
+      "notes": [
+        "Improved EPUB Compatibility: Enhanced book information and cover retrieval for a wider range of EPUB files.",
+        "SVG Cover Support: Improved compatibility with EPUB books that use SVG cover images.",
+        "Comic Reading Improvements: Refined comic cover handling, metadata extraction, and zoom interactions.",
+        "Reading Progress for Comics: Improved reading progress tracking so comics appear correctly in the Currently Reading section.",
+        "Improved Content Organization: Refined book information extraction and library organization.",
+        "RSS Reader Improvements: Restored progressive feed updates, introduced read and unread filters, and added article sharing.",
+        "Better Navigation: Improved tab navigation and general movement throughout the application.",
+        "Read Aloud Refinements: Improved playback navigation and reading progress behavior.",
+        "Catalog & Home Improvements: Refined book discovery, catalog browsing, and home shelf navigation."
+      ]
+    },
+    {
+      "versionCode": 3,
+      "versionName": "1.0.2",
+      "notes": [
+        "RSS Reader Stability: Improved reliability when updating large collections of RSS feeds.",
+        "Organized Feed Collections: Added expandable topic groups with convenient bulk feed management.",
+        "Better Feed Filtering: Improved the distinction between built-in catalog feeds and manually added subscriptions.",
+        "EPUB Navigation Fixes: Resolved several chapter navigation and reading position issues.",
+        "Improved EPUB Digests: Refined generated reading digests, including their contents navigation and presentation.",
+        "Reading Progress Controls: Improved manual reading progress adjustments and restored accurate navigation after changes.",
+        "Settings Search: Expanded settings search to include individual options and improved navigation to matching settings.",
+        "About Section: Improved the About section with easier access to CodeNest Duo community links.",
+        "Comic Metadata & Covers: Improved comic cover and metadata extraction, including genre information.",
+        "Catalog Refresh: Updated the bundled Project Gutenberg catalog."
+      ]
+    },
+    {
+      "versionCode": 2,
+      "versionName": "1.0.1",
+      "notes": [
+        "Built-in RSS Reader: Subscribe to feeds, browse unread, all, and saved articles, and get started with a curated collection of topic and regional feeds.",
+        "RSS Digest Creation: Bundle unread or selected articles into exportable EPUB digests for offline reading.",
+        "Better Feed Management: Inspect individual feeds, refresh them independently, and receive clearer error messages when updates fail.",
+        "Improved Feed Filtering: Added a compact, searchable filter menu for managing feed categories.",
+        "Clearer Reading Indicators: Added subtle visual indicators to distinguish articles that have already been read.",
+        "Reader & Comic Refinements: Improved text presentation, reading preferences, and navigation controls.",
+        "Larger EPUB Digests: Increased digest capacity to support up to 200 articles, with live progress updates and cancellation.",
+        "Smarter Catalog Updates: Improved catalog update scheduling and added a manual Project Gutenberg catalog update option in Settings.",
+        "Stability Improvements: Fixed several reader and library issues and improved application diagnostics."
+      ]
+    },
+    {
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "notes": [
+        "Initial Release: Introducing Shisho, a native Android ebook, document, and comic reader.",
+        "Multi-Format Reading: Read EPUB, PDF, TXT, Markdown, and HTML documents with customizable typography, spacing, alignment, margins, and themes.",
+        "Comics, Manga & Webtoons: Read CBZ, ZIP, and CBR archives with support for multiple reading directions and layouts, including left-to-right, right-to-left, and vertical reading.",
+        "Read Aloud: Listen to your books with text-to-speech, sentence highlighting, playback controls, and navigation between chapters and pages.",
+        "Reading Progress & Annotations: Resume reading, search within books, save bookmarks, highlight passages, and create notes.",
+        "Smart Library: Organize books, browse folders, create collections, manage reading shelves, and retrieve book information from online sources.",
+        "Offline Book Discovery: Explore a bundled Project Gutenberg catalog without an internet connection.",
+        "OPDS Catalogs: Discover and browse books through customizable OPDS sources, including Open Library and OpenEdition.",
+        "Personalized Reading: Customize application appearance, themes, colors, fonts, and reader preferences.",
+        "Diagnostics & Maintenance: Includes an in-app log manager to help inspect application issues."
+      ]
+    }
+  ]
+}

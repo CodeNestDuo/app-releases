@@ -1,0 +1,313 @@
+{
+  "versionCode": 25,
+  "versionName": "1.1.3",
+  "minSdkVersion": 24,
+  "targetSdkVersion": 36,
+  "releaseDate": "2026-12-18",
+  "apkUrl": "https://play.google.com/store/apps/details?id=com.app.alauna",
+  "releases": [
+    {
+      "versionCode": 25,
+      "versionName": "1.1.3",
+      "notes": [
+        "Year-End Sound Print Snapshot: Celebrate the new year with a personalized snapshot of your listening habits, complete with easy screenshot sharing.",
+        "Statistics Screen Refinements: Polished the library statistics dashboard for clearer insights, cleaner layout spacing, and smoother browsing.",
+        "Multi-Protocol Casting: Added built-in casting support for Google Cast, DLNA, and Web/LAN Cast so you can stream your local music directly to smart TVs, speakers, and browsers on your network.",
+        "Diagnostics Sharing & Reporting: Upgraded in-app diagnostics with streamlined sharing options, including direct GitHub issue reporting and pre-formatted email export for faster troubleshooting.",
+        "Home & MiniPlayer Refinements: Polished the home screen layout and refined MiniPlayer controls and options for smoother navigation and quicker playback access."
+      ]
+    },
+    {
+      "versionCode": 24,
+      "versionName": "1.1.24",
+      "notes": [
+        "Artist Metadata & Biographies Overhaul: Removed the Last.fm API integration following the discontinuation of free API keys on December 1, 2026. Migrated artist discovery and genre tagging to MusicBrainz with automatic rate-limit retries and multi-tier Wikipedia biography resolution.",
+        "Accurate Artist Portraits: Fixed Deezer artwork mismatches by scoring MusicBrainz relations across multiple IDs and enforcing strict artist-name matching instead of relying on generic fan-count fallbacks.",
+        "Advanced Audio Metadata Tagging: Added support for extended Vorbis, ID3, and MP4 fields (Description, Synopsis, Subtitle, URL/PURL, Label, Copyright, Conductor, Remixer, Mood, BPM, ISRC, Language), custom key-value tags, one-tap full metadata copying, and deduplicated link cards extracted across all tags.",
+        "Shake Gesture Shortcuts: Added configurable device shake gestures under Playback Settings, with four sensitivity presets (Gentle to Hard) and eight instant actions: Shuffle All, Next/Previous Track, Play/Pause, Toggle Like Status, Daily Mixes, Sleep Timer, and Quick Search.",
+        "Playlist Artwork Collage Fix: Expanded cover-art candidate resolution to eight tracks and added self-healing artwork fallback, allowing playlist thumbnails to automatically reflow and fill blank grid spaces when tracks lack embedded cover art.",
+        "Lyric Studio Sync, Timestamp & Seekbar Fixes: Fixed manual line timestamp editing so time adjustments apply accurately without double-shifting global LRC [offset:±ms] headers, fixed the seekbar prematurely jumping to the end before playback preparation, and added safe decoder and file-handle release during writes to prevent Opus/Ogg playback crashes.",
+        "Smarter Online Lyrics Search: Prioritized synced LRC results and the closest duration matches. Added live retry and network status feedback with one-tap retry, and retained search results per song to eliminate redundant API calls.",
+        "Draggable Scrollbar & UI Polish: Fixed the fast-scroller to reach the exact bottom of long lists with viewport-adaptive thumb sizing for landscape and split-screen modes. Unified the App Update dialog with the Material 3 Release Notes layout and refined the All Songs shuffle layout."
+      ]
+    },
+    {
+      "versionCode": 22,
+      "versionName": "1.1.22",
+      "notes": [
+        "Browse by Year: Added a dedicated Year view with a quick year picker to explore tracks grouped by release year, complete with track counts, album totals, and duration summaries.",
+        "Lyrics Text Animations: Added customizable synced lyrics animation styles (Default, Stage Spotlight, Karaoke Sweep, and Elastic Wave) under Artwork & Visuals settings.",
+        "Lyrics & Folder Display Polish: Improved full-screen Lyrics Box controls and fading edges, and added scrolling folder paths in the Folders tab, Folder songs screen, and Library exclusion screen.",
+        "Visualizer & App Size Optimizations: Reduced CPU and allocation overhead for smoother visualizers on older devices and trimmed unused font assets for a leaner download.",
+        "Translations & Settings Polish: Added one-tap reset for Artwork & Visuals settings and updated localizations across all supported languages."
+      ]
+    },
+    {
+      "versionCode": 21,
+      "versionName": "1.1.21",
+      "notes": [
+        "New Visualizers: Added Neural Tree, Liquid Mercury, and Celestial Orrery with true planetary orbits.",
+        "Playback Checkpoints: Automatically saves your track position every 30 seconds so your spot is never lost if closed in the background.",
+        "MiniPlayer Status Badge: Added a compact like/dislike badge to the MiniPlayer album cover.",
+        "Dialog Polish: Upgraded the update and release notes dialogs to a cleaner Material 3 layout.",
+        "Fixes: Fixed favorite status sync after backup restore and cleaned up ObjectBox background database cursors."
+      ]
+    },
+    {
+      "versionCode": 20,
+      "versionName": "1.1.20",
+      "notes": [
+        "New Particle Burst Visualizer: Watch glowing sparks burst to the beat (Diwali!!), alongside a refreshed retro arcade-inspired Dancer visualizer.",
+        "60 FPS Visualizers: Most visualizers now run smoother with zero-allocation physics and pauses cleanly to save battery.",
+        "Shuffle Anywhere: Added Shuffle All to the overflow menu across albums, artists, folders, and genres.",
+        "Smart Tag Editor: Multi-delimiter genre auto-suggest as you type with regional language support, cleaner spacing, and smoother cursor behavior.",
+        "Richer Artist Biographies & On-Demand Loading: Artist profiles now fetch full Last.fm biographies with automatic Wikipedia summary fallback when needed, and load artist cover art data on demand instead of in large bursts.",
+        "Library & MIDI Fixes: Fixed folder exclusion sync, NULL-duration audio file indexing, and MIDI playback/waveform bugs.",
+        "Smoother Audio Controls: Refined EQ spline sliders and stepped hardware volume controls for stutter-free adjustments.",
+        "32-Bit Device Crash Fix & Polish: Fixed startup crashes on older 32-bit Android devices, updated Android 15 edge-to-edge display, and refreshed translations."
+      ]
+    },
+    {
+      "versionCode": 19,
+      "versionName": "1.1.19",
+      "notes": [
+        "Quick Audio Trimming & Export: Added direct Trim Audio and Export Audio options inside song menus for faster snippet creation.",
+        "Dynamic Quick Actions: Home screen launcher shortcuts now automatically update to match your chosen in-app language.",
+        "Smarter Genre & Artist Tagging: Multi-delimiter genre autocomplete with regional and language genre support, cleaner delimiter spacing, and smoother cursor behavior.",
+        "Refined MIDI Artwork: Updated procedural MIDI sonogram covers with clear BPM, meter, and note event labels.",
+        "Startup & Theme Polish: Hardened shortcut registration on app launch, updated Material Kolor dynamic theming acknowledgements, and refined UI stability."
+      ]
+    },
+    {
+      "versionCode": 18,
+      "versionName": "1.1.18",
+      "notes": [
+        "Audio Trimmer & Export: High-precision sample-accurate trimming with lossless FFmpeg export for both audio files and SoundFont-synthesized MIDI tracks.",
+        "Interactive Waveform Seekbar: Multi-point visual waveforms for instant scrub previews, plus sub-15ms note-density waveform extraction for MIDI files.",
+        "Zero-Permission Visualizer: Visualizers now tap internal playback PCM directly, delivering smooth 60 FPS visuals with zero microphone permission required.",
+        "Decoupled DSP Audio Effects: Built-in software bass boost, 3D stereo widener, and acoustic reverb guarantee consistent sound across all devices without relying on patchy hardware HALs.",
+        "Fault-Isolated Playback: Visualizer and analysis tasks run on dedicated background threads, ensuring music playback never stutters or drops.",
+        "Thermal & Battery Optimizations: Integrated ARM NEON SIMD vectorization and zero-allocation ring buffers for cool, energy-efficient listening."
+      ]
+    },
+    {
+      "versionCode": 17,
+      "versionName": "1.1.17",
+      "notes": [
+        "CodeNest Duo Showcase: Replaced the in-app tip jar with a developer hub showcasing our other native projects, website links, and community channels.",
+        "Dynamic App Catalog: Added a lightweight, locale-aware project catalog that loads descriptions, tags, and icons directly from our server.",
+        "Reliable Tutorial Bubbles: Fixed a coordinate race condition in release builds so tutorial bubbles anchor accurately without failing to appear.",
+        "Expanded Translations: Fully localized developer hub descriptions, community links, and app metadata across all 13 supported languages."
+      ]
+    },
+    {
+      "versionCode": 16,
+      "versionName": "1.1.16",
+      "notes": [
+        "Support the Developer: Added an optional tip jar with 4 support tiers (Resonance, Harmonics, Overture, Crescendo) featuring direct Google Play checkout and local currency pricing.",
+        "MIDI Sonogram Art: Added procedural sonogram artwork that draws colorful sound waves directly from MIDI song notes.",
+        "Audio Engine Crash Fix: Fixed an immediate startup crash when loading native MIDI playback files.",
+        "Smarter Feature Tips: Tutorial bubbles now detect where they sit on the screen so arrows always point accurately at buttons instead of flipping weirdly.",
+        "Deeper Song Details: Upgraded the Song Info dialog to show extra audio properties, file metadata, and format details.",
+        "Translations Update: Brought all 13 supported languages up to date with the latest screens and settings."
+      ]
+    },
+    {
+      "versionCode": 15,
+      "versionName": "1.1.15",
+      "notes": [
+        "Reliable Playback Queue: Completely overhauled how songs line up to play, fixing random song skips and playlist synchronization bugs.",
+        "App Shortcut Fixes: Home screen and launcher shortcuts now start playback smoothly without stutter or frozen screens on cold boots.",
+        "Instant Playlist Reordering: Moving songs around in active playlists now updates immediately without falling out of sync.",
+        "Stability & Performance: Cleaned up internal background services for smoother, uninterrupted listening."
+      ]
+    },
+    {
+      "versionCode": 14,
+      "versionName": "1.1.14",
+      "notes": [
+        "13 Languages Supported: Full international translation support across Arabic, German, Spanish, French, Hindi, Japanese, Korean, Polish, Brazilian Portuguese, Russian, Telugu, and Simplified Chinese.",
+        "Interactive App Tips: Introduced helpful feature popups across the app with options to dismiss once or hide permanently.",
+        "Realistic Vinyl Animation: The tonearm needle on the vinyl record player now sweeps accurately from the outer edge to the center as your track plays.",
+        "Smaller Download Size: Switched to modern compressed SoundFont instruments (.sf3), cutting file size while keeping crisp MIDI sound quality.",
+        "Cleaner Artist Tagging: Better multi-artist separation so collaborative tracks no longer clutter your artist list.",
+        "Smoother Controls: Resolved lag and desync when scrubbing through songs or switching tracks rapidly."
+      ]
+    },
+    {
+      "versionCode": 13,
+      "versionName": "1.1.13",
+      "notes": [
+        "Queue-Based Playlists: Redesigned playlist management to fully support duplicate songs and precise drag-and-drop track reordering.",
+        "Smart Dynamic Covers: Added real-time 2x2 collage artwork previews for playlists, automatically prioritizing songs with album covers.",
+        "Native MIDI Engine: Direct playback for .mid/.midi files with custom SoundFont support, interactive falling notes, and a visual piano keyboard.",
+        "Overhauled Equalizer & Presets: Refreshed EQ screen with a curated preset catalog, custom instrument icons, and active DSP status banners.",
+        "Smoother Speed & Pitch Controls: Added fine 0.10x adjustments (0.5x–2.0x speed, 0.5x–1.5x pitch) with instant, glitch-free audio response.",
+        "New Audio Visualizers: Added Dandelion Drifting, Flying Maiden, Jazz Bar, and Mandala Lotus visualizer styles to the Now Playing screen.",
+        "Smart Collections Menu: Replaced the quick navigation menu with a clean, frosted Material 3 surface for instant access to favorites, tags, and stats.",
+        "Lossless Playlist Import: Exported M3U/M3U8 playlists now preserve their full dates and timestamps when imported back into the library.",
+        "General bug fixes, playback stability improvements, and UI enhancements."
+      ]
+    },
+    {
+      "versionCode": 12,
+      "versionName": "1.1.12",
+      "notes": [
+        "Fixed queue desynchronization and selection highlighting collisions for duplicate tracks using persistent slot IDs.",
+        "Resolved active playback queue truncation where songs from excluded or hidden folders were dropped during cold-start restoration.",
+        "Synchronized metadata and favorite status updates across the playback service, library database, and listening history.",
+        "Refreshed offline tutorials for the equalizer, audio DSP effects, and playback controls.",
+        "Improved metadata editor screen input mechanism and UI"
+      ]
+    },
+    {
+      "versionCode": 11,
+      "versionName": "1.1.11",
+      "notes": [
+        "Fixed playlist shuffle issues.",
+        "Fixed songs getting duplicated when restoring the queue.",
+        "Fixed the current song position changing unexpectedly when switching shuffle on or off.",
+        "Improved support for adding the same song multiple times to a playlist.",
+        "Fixed incorrect song highlighting in the 'In Queue' playlist screen.",
+        "Improved playback stability and playlist handling."
+      ]
+    },
+    {
+      "versionCode": 10,
+      "versionName": "1.1.10",
+      "notes": [
+        "Modular Album Artwork: Choose between Vinyl Disc, Compact Disc, Classic Cassette, and Static Card presentation styles on the Now Playing screen.",
+        "Visuals & Artwork Settings: New dedicated configuration screen to customize player aesthetics, disc animations, and visual styles.",
+        "High-Performance Embedded Art: Implemented native bitmap loader for direct native artwork extraction without frame drops.",
+        "Refined Media Notification: Upgraded notification controls with quick Favorite toggle, Shuffle toggle with proper state synchronization.",
+        "Playback Speed & Pitch Stability: Added debouncing to pitch and speed slider adjustments to prevent playback engine crashes during rapid changes.",
+        "Settings Architecture Refactor: Modularized configuration screens and decoupled view models for faster navigation."
+      ]
+    },
+    {
+      "versionCode": 9,
+      "versionName": "1.1.9",
+      "notes": [
+        "Opus Decoder & Tagging Stability: Resolved playback crashes and native decoder stalls during tag editing or artwork updates on Opus/Ogg streams, ensuring continuous, glitch-free audio.",
+        "Folder Exclusion Tree Revamp: Redesigned the directory exclusion picker with capped indentation, branch guidelines, and flattened list virtualization to eliminate UI truncation on deeply nested paths.",
+        "Resilient Playback Queue: Fixed queue bounds and active index tracking during playback errors, allowing seamless skipping forward or backward without desyncing playlist state.",
+        "Sound Effects & Equalizer Polish: Enhanced Equalizer and Volume tab controls with responsive DSP slider adjustments and persistent gain settings.",
+        "Clean Architecture Modernization: Decoupled UI modules, unified presentation screens/components across library, player, and settings, and upgraded the toolchain for a leaner binary footprint."
+      ]
+    },
+    {
+      "versionCode": 8,
+      "versionName": "1.1.8",
+      "notes": [
+        "Sleep Timer UI Sync: Reopening the app now preserves and displays the active sleep timer countdown directly in the player menu without resetting.",
+        "Granular Folder Exclusions: Exclude loose songs sitting directly in parent folders without accidentally blocking their subfolders.",
+        "New Visualizer Styles: Added smooth Geiss and Modern Hi-Fi visualizer presets for the Now Playing screen.",
+        "Non-Intrusive Engine Fallback: Visualizers silently fall back to internal processing without popping up error toasts, featuring clear status banners in Settings.",
+        "Refined Music Search: Clean pill-style search bar with single-tap filter chips to quickly narrow down songs, artists, or albums.",
+        "Smart Lyrics Matcher: Refined the online lyrics search sheet to prioritize and surface versions closest to the track's actual duration.",
+        "Instant Album Art Updates: Editing tags or replacing cover art now updates player artwork and mini players immediately without stale cache delays.",
+        "Smoother Scrolling Carousel: Improved spotlight carousel scrolling and state restoration to prevent cards from appearing partially between positions when returning to the Home screen.",
+        "Asset & Storage Cleanup: Removed unused legacy graphics and streamlined app bundle resources."
+      ]
+    },
+    {
+      "versionCode": 7,
+      "versionName": "1.1.7",
+      "notes": [
+        "Daily Mixes & Radio Stations: Algorithmic smart stations inspired by Nokia MixRadio that adapt to listening habits, dominant vibes, time of day, and catalog rediscovery.",
+        "Resilient Library Sync: Play counts, favorites, and playlists now stay linked when moving files or rescanning storage.",
+        "Multi-Copy Support: Duplicate files across different folders (e.g., Music vs. Downloads) maintain independent play counts and ratings.",
+        "Track Conflict Resolver: Easily re-link or reconcile moved audio files during backup restoration.",
+        "Redesigned Equalizer & FX: Fresh interface featuring rotary dials, bass boost, reverb, and a global bypass toggle.",
+        "Spatial Audio Controls: Added stereo widening and channel balance sliders for headphone listening.",
+        "Smoother Visualizers: Optimized rendering engine for responsive, low-latency audio visualizers.",
+        "Hardware Volume Sync: Player volume now stays directly synchronized with device media steps.",
+        "Stable Queue Reordering: Resolved crashes when dragging and dropping tracks in playlists containing duplicates.",
+        "Contextual Playlist Naming: Auto-suggests playlist names based on the current playing track or album.",
+        "In-App Diagnostics: Added a system log viewer and diagnostic export tool under Settings.",
+        "Custom Typography: Added Inter, Lexend, Open Sans, Selawik, and Work Sans font options in Appearance settings.",
+        "Hardened Backups: Improved reliability of local JSON export/import for playlists, tags, and history."
+      ]
+    },
+    {
+      "versionCode": 6,
+      "versionName": "1.1.6",
+      "notes": [
+        "Smarter Sleep Timer: stop playback by duration, song count, end of queue, or after a specific track finishes",
+        "Custom sleep timer options with direct numeric inputs for precise minutes or track counts",
+        "Fixed sleep timer lifecycle: audio now pauses cleanly without breaking UI playback controls or closing the app",
+        "New single-tap Track Rating dialog to quickly mark songs as Liked, Disliked, or Neutral",
+        "Smoother, jitter-free queue reordering with rock-solid duplicate track handling",
+        "Faster and more responsive song lists with scoped recomposition across all library screens",
+        "Added home screen app launcher shortcuts to quickly Play, Shuffle, Search, or open Favorites",
+        "Fixed background playback stability, lifecycle bugs, and database sync edge cases"
+      ]
+    },
+    {
+      "versionCode": 5,
+      "versionName": "1.1.5",
+      "notes": [
+        "Faster, instant loading and smoother sorting in Favorites and smart playlists",
+        "Added audio pitch controls in playback settings and player dialogs",
+        "Customizable play-count thresholds (set duration percentage or time cap for played tracks)",
+        "Fixed playback queue bugs, track skipping, and timeline desync issues",
+        "More reliable album artwork loading across the app",
+        "Improved playlist backup and restore reliability",
+        "Cleaner, refreshed controls and button layout on the Now Playing screen",
+        "Simplified onboarding: only audio storage access is required to get started",
+        "Easier permission recovery with one-tap shortcuts to App Settings when needed",
+        "Added a unified sort-order dialog across all music lists"
+      ]
+    },
+    {
+      "versionCode": 4,
+      "versionName": "1.1.0",
+      "notes": [
+        "Migrated core persistence to ObjectBox for sub-millisecond library queries, reactive flows, and atomic metadata updates",
+        "Enhanced Artist Hub with MusicBrainz demographics (origin, active years, and lifespan/dissolution tracking) and persistent web relations",
+        "Revamped artist visual pipeline with automated Deezer high-res portraits, Wikimedia fallback, and manual MBID/custom artwork overrides",
+        "Added Interactive Library Statistics dashboard with play habit leaderboards, storage footprints, and direct navigation to top artist discographies",
+        "Added Genres exploration with Spotify-style visual cards and unified multi-genre classification",
+        "Expanded Top Bar Quick Discovery hub with direct access to Favorites, Most Played, Recently Played, Recently Added, Genres, and Mood/Context vibes",
+        "Re-engineered album artwork pipeline using efficient BitmapFactory downsampling (RGB_565) and embedded ID3 extraction fallback to eliminate scroll stutter",
+        "Added MediaStore audio folder exclusion picker and Scoped Storage directory blacklisting in Scan Settings",
+        "Integrated 'Set as Ringtone' action with Scoped Storage write fallbacks and system setting permission handling",
+        "Upgraded audio playback engine with gapless playback, silence skipping, and volume normalization",
+        "Integrated multi-artist and multi-genre splitting across indexing layers, search filters, and detail dialogs",
+        "Enhanced Song Info dialog with basicMarquee scrolling, raw storage path inspection, and quick tag editing"
+      ]
+    },
+    {
+      "versionCode": 3,
+      "versionName": "1.0.4",
+      "notes": [
+        "TagLib and metadata editor enhancements",
+        "Fixed playback service bugs and stability issues",
+        "Refined themes, layouts, UI, and documentation tutorials",
+        "Added more audio visualizers",
+        "Fixed settings screens and reactive state updates"
+      ]
+    },
+    {
+      "versionCode": 2,
+      "versionName": "1.0.2",
+      "notes": [
+        "Fixed persistent playlist desync and random reshuffle bug across app restarts",
+        "Improved queue state restoration: original pre-shuffled list is now losslessly preserved",
+        "UI and mini player stabilization with robust media session synchronization"
+      ]
+    },
+    {
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "notes": [
+        "High-fidelity local audio playback with gapless controls and queue management",
+        "Dynamic real-time audio visualizers (Topographic Waves, Concentric Rings, Winamp Classic, and more)",
+        "Full-featured Lyric Sync Studio to time, edit, and embed synchronized lyrics directly into track files",
+        "Advanced metadata editor with tag management and custom album artwork picker",
+        "Dual listening categorization: explore tracks by mood vibes (~) and listening contexts (#)",
+        "Modern Jetpack Compose design with dynamic Material You themes and responsive landscape support"
+      ]
+    }
+  ]
+}

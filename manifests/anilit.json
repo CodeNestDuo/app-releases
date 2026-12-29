@@ -1,0 +1,30 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/CodeNestDuo/app-releases/releases#release-anilit-latest",
+  "releases": [
+    {
+      "versionCode": 2,
+      "versionName": "1.0.1",
+      "notes": [
+        "Episode Range Selector & Status Badges: Added a compact, horizontally scrollable range selector (1–50, 51–100, etc.) across all three episode viewing modes with preserved range and scroll state, plus green circle-check badges for watched episodes and play indicators for in-progress episodes.",
+        "Smart Batch-Reuse Episode Switching: Added seamless batch torrent reuse when switching episodes, reactive episode numbering in media players, auto-advancement on completion, and near-end resume guards to prevent EOF loops.",
+        "Grouped Airing Schedule Timeline: Grouped same-time airing shows into single timeline slots with one shared time marker and stacked cards along an unbroken rail.",
+        "Search & Explore State Preservation: Fixed redundant AniList reloads and scroll resets when navigating back from anime details to Search or Explore.",
+        "Searchable Settings & Developer Hub: Added inline settings search with a centralized registry, unified settings entry rendering, and the CodeNest Duo developer support banner and hub.",
+        "DNS over HTTPS & Network Settings: Added selectable DoH resolvers (Cloudflare, Google Public DNS, Quad9) with SelectiveDoH routing and configurable HTTP connection timeout sliders.",
+        "In-App Updates & Release Notes: Integrated structured release notes and update dialogs matching the CodeNest Duo changelog format.",
+        "Structured Diagnostics Sharing: Enhanced System Diagnostics with an export bottom sheet supporting email attachment, GitHub issue pre-filling with clipboard log snippets, Downloads export, and Android share sheet integration."
+      ]
+    },
+    {
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "notes": [
+        "Initial Release: Native Android anime client built with Navigation 3, LibMPV and Media3 playback, and torrent streaming support.",
+        "AniList, MAL & Kitsu Tracking: Browse trending carousels, genres, airing schedules, and sync watch progress across trackers.",
+        "Extensible Source Architecture: Manage repositories, extension mirrors, and custom proxy URLs directly from the app."
+      ]
+    }
+  ]
+}

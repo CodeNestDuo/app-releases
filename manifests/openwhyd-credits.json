@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "users": [
+    {
+      "userId": "4d94501d1f78ac091dbc9b4d",
+      "handle": "adrien",
+      "role": "maintainer",
+      "badge": "Openwhyd Maintainer",
+      "colorHex": "#00897B"
+    },
+    {
+      "userId": "6acb79a0fb1076e47597e4f4",
+      "handle": "lax_man",
+      "role": "maintainer",
+      "badge": "Android Maintainer",
+      "colorHex": "#D81B60"
+    }
+  ]
+}
